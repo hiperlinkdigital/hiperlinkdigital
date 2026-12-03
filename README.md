@@ -4,7 +4,7 @@ Web agency from Croatia. We build, maintain and secure WordPress websites and on
 
 ### Free WordPress plugins
 
-No paid version, no upsell, no ads in the dashboard. All three are fully translated into Croatian.
+No paid version, no upsell, no ads in the dashboard. All three are translated into Croatian.
 
 | Plugin | What it does |
 | --- | --- |
