@@ -4,13 +4,14 @@ Web agency from Croatia. We build, maintain and secure WordPress websites and on
 
 ### Free WordPress plugins
 
-No paid version, no upsell, no ads in the dashboard. All three are translated into Croatian.
+Every feature works without payment, with no account and no ads in the dashboard. All four are translated into Croatian.
 
 | Plugin | What it does |
 | --- | --- |
 | [Hiperlink Security](https://wordpress.org/plugins/hiperlink-security/) | Two-factor login, hardening, security headers with CSP, activity log and a site check |
 | [Hiperlink HUB3 Barcode](https://wordpress.org/plugins/hiperlink-hub3-barcode/) | The Croatian HUB3 2D barcode for bank transfers, on WooCommerce orders, emails and any page |
 | [Hiperlink Cjenik](https://wordpress.org/plugins/hiperlink-cjenik/) | Price lists and base prices under Croatia's 2026 price list rules (NN 132/2026) |
+| [Hiperlink Consent](https://wordpress.org/plugins/hiperlink-consent/) | A cookie banner with Google Consent Mode v2, a scanner and a script blocker, with no account and no outside consent service |
 
 ### Free tools
 
