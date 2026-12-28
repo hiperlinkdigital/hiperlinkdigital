@@ -19,7 +19,7 @@ No signup: [website security and SEO check](https://hiperlink.digital/services/w
 
 ### EU Web Index
 
-A monthly public measurement of the speed and security of thousands of websites in all 27 EU countries: [hiperlink.digital/web-index](https://hiperlink.digital/web-index/).
+A quarterly public measurement of the speed and security of thousands of websites in all 27 EU countries: [hiperlink.digital/web-index](https://hiperlink.digital/web-index/).
 
 ### Contributing
 
